@@ -1,0 +1,15 @@
+5e00bf071de44a9b9c8ffb57e20f9e9f11af7ea6e1b4bb64aec599c92938488e  decred-rediscovered-ai-automatons-candidates-and-loose-exploration-2026-04-v1.zip
+86cc429b64294e470fbdf7c93e3664b3b510e7b41b0f8e06052e30bca3be6c90  decred-rediscovered-editable-sources-2026-04-v1.zip
+219d11b1de7a54f7f7d322cdf7e8672ab2228ed3b7bd7d472a142c9d06ba8213  decred-rediscovered-hero-imagery-finals-2026-04-v1.zip
+545c2aa064f947ae9557f9ec9cbe3755a8e0d5f7e32920cd5ab5c1e3c480026f  decred-rediscovered-hero-imagery-misc-production-assets-2026-04-v1.zip
+d91c986df8a11dc654ba951d59255c79947ceb7cee98bd465928acd6f749a95a  decred-rediscovered-monuments-and-scenery-candidates-2026-04-v1.zip
+ffabf67cf356d06feeaa2b34abcb9bdd3aa4f6102aa3e79baf9a7a3d6765c61b  decred-rediscovered-preproduction-batch-01-2026-04-v1.zip
+6d8b21659cffa0c23bd4a511becb83cf00bf5640744c8a247395f3633307fae5  decred-rediscovered-preproduction-batch-02-2026-04-v1.zip
+f41656e8dde5b48cac105a415f3648bb4fc87ab27e25a2a683aa7faa3de81407  decred-rediscovered-preproduction-video-2026-04-v1.zip
+6a3428c184109a0e9f7c72a0ce4a9392ed93738cd50c38b6112e95b108d6058b  decred-rediscovered-source-faithful-hero-and-preproduction-2026-04-v1.zip
+d3598848ca61fadf1de2af9a2cc132f98510680c694daf0e1502ea1fad497537  decred-rediscovered-source-faithful-production-2026-04-v1.zip
+cd92f8910fceb8c5dca3f66fbaf92b5458350caada585b969733fe1f7e863c2e  decred-rediscovered-source-faithful-ux-ui-and-review-docs-2026-04-v1.zip
+66b1c7cde749921238d60618d5d95c9a90fdd153c9ddb9c987da25f99cc89903  decred-rediscovered-stakey-candidates-loose-exploration-and-source-2026-04-v1.zip
+1956e3902dcbf7abe96afc39b7a24a22ea08c88924ce3df8961e41ed4859e94d  decred-rediscovered-ui-components-iconography-and-imagery-2026-04-v1.zip
+c9160baae44b83a54bc7b45512568abe23614a0c92eac612b0872924414667c1  decred-rediscovered-ux-ia-production-and-rough-framing-2026-04-v1.zip
+a5133b2280532e7665e4a459e2f8bcc4cd46953712ef8439f2189a3f900ba68c  decred-rediscovered-ux-ui-concept-review-exports-2026-04-v1.zip
