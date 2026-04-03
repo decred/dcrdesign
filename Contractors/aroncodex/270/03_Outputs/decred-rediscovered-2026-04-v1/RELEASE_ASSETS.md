@@ -1,6 +1,17 @@
 # Release Assets
 
-Staging release ledger for the fork-hosted publication step. Before `gh release create`, `staging_url` remains pending. After the staging release is live, backfill the exact fork release asset URLs and keep `canonical_upstream_url` as pending until upstream publication occurs.
+Fork-hosted staging release ledger for the published `decred-rediscovered-2026-04-v1-staging` release on `aroncodex/dcrdesign`. Exact staging URLs are listed below. `canonical_upstream_url` remains pending until upstream publication occurs.
+
+## Start Here
+
+- Fastest overview: open the draft PR review docs first, especially `00_Documents/final-candidate-deck.pdf`, then browse `PREVIEWS/`, then check `INDEX.md`.
+- Highest-confidence website art: download `decred-rediscovered-hero-imagery-finals-2026-04-v1.zip`.
+- UI implementation assets: download `decred-rediscovered-ui-components-iconography-and-imagery-2026-04-v1.zip` and `decred-rediscovered-ux-ia-production-and-rough-framing-2026-04-v1.zip`.
+- UX/UI concept review exports: download `decred-rediscovered-ux-ui-concept-review-exports-2026-04-v1.zip`.
+- Mascot and Stakey work: download `decred-rediscovered-stakey-candidates-loose-exploration-and-source-2026-04-v1.zip`.
+- Exploration and future feedstock: download the pre-production bundles, the AI Automatons bundle, and the Monuments & Scenery bundle.
+- Original working structure and archival recovery: use the three `source-faithful` archives.
+- Editable files only: use `decred-rediscovered-editable-sources-2026-04-v1.zip`.
 
 | asset_filename | tag_name | size_bytes | sha256 | staging_url | canonical_upstream_url | contents_summary | audience | status_notes |
 | --- | --- | ---: | --- | --- | --- | --- | --- | --- |

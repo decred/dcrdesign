@@ -5,9 +5,9 @@ This archive is published as a public creative corpus and reference set for futu
 ## Status Model
 
 - `final`: high-resolution hero exports from `Generative Art/Hero Imagery/High res Finals`
-- `candidate`: production-ready exports and concept-review materials that appear closer to implementation but were not treated as merged/live assets
+- `candidate`: production-ready exports and concept-review materials that are closer to implementation but were not treated as merged or live assets
 - `exploration`: pre-production batches, loose explorations, rough framing, and other feedstock for future creative work
-- `source`: editable PSD/Figma files plus explicitly labeled non-editable source folders such as `Stakey/Dither Greyscale Source`
+- `source`: editable PSD and Figma files plus explicitly labeled non-editable source folders such as `Stakey/Dither Greyscale Source`
 - `doc`: pull-request review documents and authored Markdown materials
 
 ## Path Normalization

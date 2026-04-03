@@ -10,8 +10,8 @@ This package is intended to serve as public creative feedstock for future commun
 
 ## Recommended Starting Points
 
-- For direct implementation references: hero finals, UI components/iconography/imagery, and UX IA/production bundles.
-- For inspiration and remixing: pre-production batches, Stakey loose exploration, Monuments & Scenery, and AI Automatons.
+- For direct implementation references: hero finals, UI components, iconography, imagery, and UX IA and production bundles.
+- For inspiration and remixing: pre-production batches, Stakey loose exploration, Monuments and Scenery, and AI Automatons.
 - For editable source work: the dedicated editable-sources bundle.
 
 ## Preservation Rules For Remixing

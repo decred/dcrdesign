@@ -6,6 +6,14 @@
 - Published manifest rows: `1388`
 - Unassigned files: `0`
 
+## Start Here
+
+- Fastest overview: read `../../00_Documents/final-candidate-deck.pdf`, then browse `PREVIEWS/`, then check `README.md`.
+- Best first download for website art: `decred-rediscovered-hero-imagery-finals-2026-04-v1.zip`.
+- Best first downloads for implementation work: `decred-rediscovered-ui-components-iconography-and-imagery-2026-04-v1.zip` and `decred-rediscovered-ux-ia-production-and-rough-framing-2026-04-v1.zip`.
+- Best first downloads for exploration and future remixing: the pre-production bundles, `decred-rediscovered-ai-automatons-candidates-and-loose-exploration-2026-04-v1.zip`, and `decred-rediscovered-monuments-and-scenery-candidates-2026-04-v1.zip`.
+- Best first download for editable files: `decred-rediscovered-editable-sources-2026-04-v1.zip`.
+
 ## Release Asset Inventory
 
 | Asset | Tier | Files | Size (MiB) |
